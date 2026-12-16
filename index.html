@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eliana Marcela — Cosmetología, Estética Integral y Cosmiatría | Montería y Tierralta</title>
+  <meta name="description" content="Tratamientos faciales, cosmiatría, masajes relajantes y estética corporal a domicilio en Montería y por agenda programada en Tierralta, Córdoba. Atención profesional 100% personalizada." />
+  <meta name="theme-color" content="#F7F3EE" />
+
+  <!-- Open Graph para compartir en Instagram y WhatsApp -->
+  <meta property="og:title" content="Eliana Marcela — Cosmetología, Estética Integral y Cosmiatría" />
+  <meta property="og:description" content="Desconéctate y renueva tu piel con atención profesional en tu propio hogar. Domicilio en Montería y agenda programada en Tierralta, Córdoba." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_CO" />
+
+  <!-- Favicon minimalista SVG en tono azul Whispy Blue -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23FCFBF9' stroke='%239FB5D1' stroke-width='2.5'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Georgia,serif' font-size='24' fill='%234F6A8A'%3EEM%3C/text%3E%3C/svg%3E" />
+
+  <!-- Tipografías Editorial Serif + Sans-Serif Limpia -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- =========================================================
+       A. BARRA DE NAVEGACIÓN (STICKY HEADER)
+  ========================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Eliana Marcela — Cosmetología, Estética Integral y Cosmiatría">
+        <span class="brand-mark">
+          <img
+            src="assets/logo-em.jpg"
+            alt="Iniciales EM — Eliana Marcela"
+          />
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Eliana Marcela</span>
+          <span class="brand-subtitle">Cosmetología · Estética Integral · Cosmiatría</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link">Inicio</a>
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#modalidad" class="nav-link">Zonas y Modalidad</a>
+        <a href="#cuidados" class="nav-link">Cuidados</a>
+        <a href="#agendar" class="nav-link">Agendar Cita</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="selection-pill-btn" id="openDrawerBtn" aria-label="Ver servicios seleccionados">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="selection-count" id="headerCount">0</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileNav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú Móvil -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <nav class="mobile-nav-links" aria-label="Menú móvil">
+        <a href="#inicio" class="mobile-link">Inicio</a>
+        <a href="#servicios" class="mobile-link">Servicios</a>
+        <a href="#modalidad" class="mobile-link">Zonas y Modalidad</a>
+        <a href="#cuidados" class="mobile-link">Cuidados Previos</a>
+        <a href="#agendar" class="mobile-link">Agendar Cita</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         B. HERO SECTION (PORTADA PRINCIPAL)
+    ========================================================== -->
+    <section class="hero" id="inicio">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Montería a domicilio · Tierralta por agenda</span>
+          </div>
+
+          <h1 class="hero-title">
+            Tu piel y tu bienestar merecen <em>atención profesional</em>, sin salir de casa.
+          </h1>
+
+          <p class="hero-subtitle">
+            Tratamientos faciales, corporales y de relajación realizados por profesional en Cosmetología, Estética Integral y Cosmiatría. Atención a domicilio en Montería y fechas programadas en Tierralta.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#servicios" class="btn btn-primary btn-lg">
+              <span>Explorar Tratamientos</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#agendar" class="btn btn-outline btn-lg" data-scroll-booking>
+              <span>Reservar Cita Ahora</span>
+            </a>
+          </div>
+
+          <!-- Insignias de confianza -->
+          <div class="trust-grid" aria-label="Garantías de atención">
+            <div class="trust-card">
+              <span class="trust-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+              </span>
+              <div class="trust-copy">
+                <strong>Atención 100% personalizada</strong>
+                <span>Protocolos adaptados a tus objetivos</span>
+              </div>
+            </div>
+
+            <div class="trust-card">
+              <span class="trust-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                </svg>
+              </span>
+              <div class="trust-copy">
+                <strong>Protocolos bioseguros y equipos portátiles</strong>
+                <span>Insumos estériles y aparatología clínica</span>
+              </div>
+            </div>
+
+            <div class="trust-card">
+              <span class="trust-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <path d="M12 8v4l2.5 2.5"></path>
+                </svg>
+              </span>
+              <div class="trust-copy">
+                <strong>Valoración previa según tu tipo de piel</strong>
+                <span>Diagnóstico cosmiátrico en cada sesión</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay">
+          <div class="hero-image-frame">
+            <img
+              src="assets/hero-spa.jpg"
+              alt="Productos dermatológicos, toallas de algodón orgánico y ambiente minimalista de cosmiatría de Eliana Marcela"
+              loading="eager"
+            />
+          </div>
+          <div class="hero-float-card">
+            <p class="float-quote">Desconéctate y renueva tu piel con atención profesional en tu propio hogar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         C. CATÁLOGO COMPLETO DE SERVICIOS
+    ========================================================== -->
+    <section class="section catalog-section" id="servicios">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-kicker">Carta de Tratamientos</span>
+          <h2 class="section-title">Experiencias de cuidado facial, corporal y relajación</h2>
+          <p class="section-lead">
+            Selecciona uno o varios procedimientos para construir tu sesión ideal. El valor estimado se calcula automáticamente antes de confirmar tu cita por WhatsApp.
+          </p>
+        </div>
+
+        <!-- Filtros por categoría (sin numeración) -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filtrar servicios por categoría">
+          <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-category="todos">
+            Todos
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-category="faciales">
+            Faciales &amp; Cosmiatría
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-category="masajes">
+            Masajes &amp; Relajación
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-category="corporales">
+            Corporales &amp; Moldeo
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-category="rituales">
+            Combos &amp; Rituales
+          </button>
+        </div>
+
+        <!-- Grid dinámico de tarjetas -->
+        <div class="services-grid" id="servicesGrid" aria-live="polite"></div>
+
+        <!-- Sección exclusiva: BONOS DE REGALO -->
+        <div class="ritual-banner reveal" id="bonos">
+          <div class="ritual-banner-media">
+            <img
+              src="assets/rituals-wellness.jpg"
+              alt="Piedras volcánicas, herramientas de bienestar y aceites botánicos para bonos de regalo"
+              loading="lazy"
+            />
+          </div>
+          <div class="ritual-banner-body">
+            <span class="section-kicker">BONOS DE REGALO</span>
+            <h3>Regala un momento de calma y cuidado a medida</h3>
+            <p>
+              Elige los tratamientos faciales, masajes o rituales que deseas regalar y crea un bono digital personalizado para cumpleaños, aniversarios o fechas especiales.
+            </p>
+            <div class="ritual-banner-actions">
+              <button type="button" class="btn btn-secondary" id="openGiftModalBtn">Elegir servicios para regalar</button>
+              <button type="button" class="btn-link btn-link-reset" id="openGiftTermsBtn">Ver condiciones del bono →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         D. CÓMO FUNCIONA EL SERVICIO A DOMICILIO Y POR AGENDA
+    ========================================================== -->
+    <section class="section modality-section" id="modalidad">
+      <div class="container">
+        <div class="modality-layout">
+          <div class="modality-intro reveal">
+            <span class="section-kicker">Zonas y Modalidad</span>
+            <h2 class="section-title">¿Cómo funciona el servicio a domicilio y por agenda?</h2>
+            <p class="section-lead">
+              Transformamos un rincón tranquilo de tu hogar en una cabina estética limpia, cómoda y relajante, con todos los protocolos de bioseguridad.
+            </p>
+
+            <div class="modality-image-card">
+              <img
+                src="assets/home-service.jpg"
+                alt="Espacio de hogar preparado con camilla portátil e insumos estériles para tratamiento estético a domicilio"
+                loading="lazy"
+              />
+            </div>
+
+            <!-- Tarjetas de Cobertura Geográfica -->
+            <div class="coverage-cards">
+              <article class="coverage-card">
+                <div class="coverage-head">
+                  <span class="coverage-badge">Domicilio</span>
+                </div>
+                <h3>Montería, Córdoba</h3>
+                <p>Atención directa en tu casa o apartamento con horarios flexibles en franja de mañana, tarde o noche.</p>
+              </article>
+
+              <article class="coverage-card is-accent">
+                <div class="coverage-head">
+                  <span class="coverage-badge">Agenda Programada</span>
+                </div>
+                <h3>Tierralta, Córdoba</h3>
+                <p>Jornadas programadas periódicamente. Reserva tu cupo con anticipación para asegurar tu horario preferido.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="steps-column reveal reveal-delay">
+            <ol class="steps-list">
+              <li class="step-card">
+                <span class="step-number">01</span>
+                <div class="step-content">
+                  <h3>Eliges tu tratamiento</h3>
+                  <p>
+                    Exploras el catálogo y seleccionas uno o varios servicios faciales, corporales o rituales según las necesidades de tu piel o el nivel de descanso que buscas.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-card">
+                <span class="step-number">02</span>
+                <div class="step-content">
+                  <h3>Confirmamos disponibilidad y ciudad</h3>
+                  <p>
+                    Nos escribes por WhatsApp con tu solicitud prellenada. Coordinamos tu cita a domicilio en <strong>Montería</strong>, o reservamos tu espacio en la próxima jornada programada en <strong>Tierralta, Córdoba</strong> y sus alrededores.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-card">
+                <span class="step-number">03</span>
+                <div class="step-content">
+                  <h3>Llevamos la experiencia a tu espacio</h3>
+                  <p>
+                    Solo necesitas un espacio tranquilo y ventilado. Llevamos camilla portátil, insumos esterilizados y desechables, aparatología portátil y productos dermatológicos profesionales.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         E. CUIDADOS PREVIOS Y RECOMENDACIONES (SOLO 1.ª PREGUNTA)
+    ========================================================== -->
+    <section class="section care-section" id="cuidados">
+      <div class="container container-narrow">
+        <div class="section-header center reveal">
+          <span class="section-kicker">Guía del Paciente</span>
+          <h2 class="section-title">Cuidados previos y recomendaciones</h2>
+          <p class="section-lead">
+            Información clara para preparar tu cita, potenciar los resultados en tu piel y disfrutar una experiencia segura de principio a fin.
+          </p>
+        </div>
+
+        <div class="accordion reveal" id="faqAccordion">
+          <div class="accordion-item is-open">
+            <button type="button" class="accordion-trigger" aria-expanded="true">
+              <span>¿Qué debo tener listo en casa para mi cita a domicilio?</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-body">
+                <p>
+                  Solo necesitas un espacio amplio, despejado y tranquilo donde podamos ubicar la camilla portátil con comodidad, idealmente cerca de un tomacorriente para equipos como alta frecuencia o vapor de ozono, y acceso a agua limpia.
+                </p>
+                <p>
+                  Te sugerimos usar ropa cómoda y, si es un tratamiento facial, llegar con el rostro libre de maquillaje pesado (aunque siempre realizamos higienización profesional al inicio). Nosotros llevamos toda la lencería, insumos desechables y productos.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         F. FLUJO / FORMULARIO INTELIGENTE DE RESERVA WHATSAPP
+    ========================================================== -->
+    <section class="section booking-section" id="agendar">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-kicker">Agenda tu Cita</span>
+          <h2 class="section-title">Personaliza tu solicitud y confírmala por WhatsApp</h2>
+          <p class="section-lead">
+            Completa tus datos y revisa los tratamientos elegidos. Al enviar, se abrirá WhatsApp con tu solicitud ordenada y lista para confirmar disponibilidad.
+          </p>
+          <div class="free-delivery-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>El domicilio es gratis</span>
+          </div>
+        </div>
+
+        <div class="booking-grid reveal">
+          <!-- Resumen de servicios seleccionados -->
+          <aside class="booking-summary-card" aria-label="Resumen de servicios seleccionados">
+            <div class="summary-header">
+              <div>
+                <h3>Tu selección</h3>
+                <p class="summary-subtitle" id="summarySubtitle">Aún no has elegido tratamientos</p>
+              </div>
+              <button type="button" class="btn-text-subtle" id="clearSelectionBtn" hidden>Limpiar</button>
+            </div>
+
+            <div class="selected-list" id="bookingSelectedList"></div>
+
+            <div class="summary-totals" id="summaryTotals" hidden>
+              <div class="summary-row">
+                <span>Duración estimada</span>
+                <strong id="summaryDuration">—</strong>
+              </div>
+              <div class="summary-row">
+                <span>Domicilio</span>
+                <strong class="summary-free-tag">Gratis</strong>
+              </div>
+              <div class="summary-row summary-total-row">
+                <span>Total estimado</span>
+                <strong id="summaryTotalPrice">$0 COP</strong>
+              </div>
+            </div>
+
+            <div class="summary-footer-actions">
+              <a href="#servicios" class="btn btn-outline btn-sm btn-full">
+                <span>+ Explorar o agregar tratamientos</span>
+              </a>
+            </div>
+          </aside>
+
+          <!-- Formulario de datos del cliente -->
+          <form class="booking-form-card" id="bookingForm" novalidate>
+            <div class="form-grid">
+              <div class="form-field form-field-full">
+                <label for="clientName">Nombre completo <span class="required">*</span></label>
+                <input
+                  type="text"
+                  id="clientName"
+                  name="clientName"
+                  placeholder=""
+                  autocomplete="name"
+                  required
+                />
+                <span class="field-error" id="nameError" role="alert"></span>
+              </div>
+
+              <div class="form-field form-field-full">
+                <span class="field-label">Ciudad <span class="required">*</span></span>
+                <div class="city-selector city-selector-3" role="radiogroup" aria-label="Ciudad">
+                  <label class="city-option">
+                    <input type="radio" name="city" value="Montería (Servicio a domicilio)" checked />
+                    <span class="city-option-box">
+                      <strong>Montería</strong>
+                      <small>Servicio a domicilio</small>
+                    </span>
+                  </label>
+                  <label class="city-option">
+                    <input type="radio" name="city" value="Tierralta (Agenda programada)" />
+                    <span class="city-option-box">
+                      <strong>Tierralta</strong>
+                      <small>Agenda programada</small>
+                    </span>
+                  </label>
+                  <label class="city-option">
+                    <input type="radio" name="city" value="Alrededores de Tierralta (Servicio a domicilio)" />
+                    <span class="city-option-box">
+                      <strong>Alrededores de Tierralta</strong>
+                      <small>Servicio a domicilio</small>
+                    </span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-field form-field-full">
+                <label for="neighborhood">Barrio o sector <span class="optional">(opcional)</span></label>
+                <input
+                  type="text"
+                  id="neighborhood"
+                  name="neighborhood"
+                  placeholder=""
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="preferredDate">Fecha preferida</label>
+                <input type="date" id="preferredDate" name="preferredDate" />
+              </div>
+
+              <div class="form-field">
+                <span class="field-label">Franja horaria preferida</span>
+                <div class="slot-selector" role="radiogroup" aria-label="Franja horaria preferida">
+                  <label class="slot-pill">
+                    <input type="radio" name="timeSlot" value="Mañana" checked />
+                    <span>Mañana</span>
+                  </label>
+                  <label class="slot-pill">
+                    <input type="radio" name="timeSlot" value="Tarde" />
+                    <span>Tarde</span>
+                  </label>
+                  <label class="slot-pill">
+                    <input type="radio" name="timeSlot" value="Noche" />
+                    <span>Noche</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Campo dinámico cuando se selecciona el chip "Es para regalo" -->
+              <div class="form-field form-field-full gift-recipient-wrap" id="giftRecipientWrap" hidden>
+                <label for="bookingGiftRecipient">Nombre de quien recibe el regalo <span class="optional">(opcional)</span></label>
+                <input
+                  type="text"
+                  id="bookingGiftRecipient"
+                  name="bookingGiftRecipient"
+                  placeholder=""
+                />
+              </div>
+
+              <div class="form-field form-field-full">
+                <label for="clientNotes">Nota breve <span class="optional">(opcional)</span></label>
+                <textarea
+                  id="clientNotes"
+                  name="clientNotes"
+                  rows="3"
+                  placeholder="Cuéntanos si tienes piel sensible, alguna condición especial, si es para regalo o si deseas valoración previa..."
+                ></textarea>
+                <div class="quick-chips" aria-label="Sugerencias rápidas de nota">
+                  <button type="button" class="chip-btn" data-chip="Piel sensible" aria-pressed="false">Piel sensible</button>
+                  <button type="button" class="chip-btn" data-chip="Es para regalo" aria-pressed="false">Es para regalo</button>
+                  <button type="button" class="chip-btn" data-chip="Quiero valoración" aria-pressed="false">Quiero valoración</button>
+                  <button type="button" class="chip-btn" data-chip="Primera vez" aria-pressed="false">Primera vez</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-whatsapp btn-lg btn-full">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+                <span>Enviar Solicitud por WhatsApp</span>
+              </button>
+            </div>
+
+            <p class="form-microcopy">
+              El domicilio es gratis. Sin cobros automáticos en línea: tu cita queda confirmada al validar disponibilidad por WhatsApp.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       G. FOOTER MINIMALISTA
+  ========================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="brand-name footer-brand-name">Eliana Marcela</div>
+          <p class="footer-brand-role">Cosmetología, Estética Integral y Cosmiatría</p>
+          <p class="footer-coverage">Montería y Tierralta, Córdoba, Colombia</p>
+        </div>
+
+        <div class="footer-links-col footer-contact-col">
+          <h4>Instagram</h4>
+          <ul class="social-list">
+            <li>
+              <a href="https://instagram.com/elianamarcelaspa" target="_blank" rel="noopener noreferrer">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+                <span>@elianamarcelaspa</span>
+              </a>
+            </li>
+            <li>
+              <a href="tel:+573126797002" id="footerPhoneLink">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <span id="footerPhoneText">+57 312 679 7002</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-ethics">
+        <p>
+          <strong>Nota ética profesional:</strong> Todos los procedimientos estéticos y cosmiátricos se realizan previa valoración de piel y estado general del paciente.
+        </p>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="currentYear"></span> Eliana Marcela. Todos los derechos reservados.</span>
+        <a href="#inicio" class="back-to-top">Volver arriba ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       PANEL LATERAL (SLIDE-OVER DRAWER) DE SELECCIÓN
+  ========================================================== -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="selection-drawer" id="selectionDrawer" aria-hidden="true" aria-label="Resumen de tratamientos seleccionados">
+    <div class="drawer-header">
+      <div>
+        <h3>Tu selección de cita</h3>
+        <p id="drawerCountLabel">0 tratamientos seleccionados</p>
+      </div>
+      <button type="button" class="icon-close-btn" id="closeDrawerBtn" aria-label="Cerrar panel">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-body" id="drawerSelectedList"></div>
+
+    <div class="drawer-footer">
+      <div class="drawer-total" id="drawerTotalWrap" hidden>
+        <span>Total estimado</span>
+        <strong id="drawerTotalPrice">$0 COP</strong>
+      </div>
+      <button type="button" class="btn btn-primary btn-lg btn-full" id="drawerProceedBtn">
+        Completar datos y agendar
+      </button>
+    </div>
+  </aside>
+
+  <!-- =========================================================
+       MODAL INTERACTIVO: CREAR BONO DE REGALO
+  ========================================================== -->
+  <div class="modal-backdrop" id="giftModalBackdrop" hidden></div>
+  <div class="modal-dialog" id="giftModal" role="dialog" aria-modal="true" aria-labelledby="giftModalTitle" hidden>
+    <div class="modal-header">
+      <div>
+        <span class="section-kicker modal-kicker">Bonos de Regalo</span>
+        <h3 id="giftModalTitle">Arma tu bono personalizado</h3>
+      </div>
+      <button type="button" class="icon-close-btn" id="closeGiftModalBtn" aria-label="Cerrar ventana de bono">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <form class="modal-body" id="giftForm" novalidate>
+      <div class="gift-section-block">
+        <div class="gift-block-head">
+          <h4>1. Elige los tratamientos para regalar</h4>
+          <span class="gift-selected-badge" id="giftSelectedCount">0 seleccionados</span>
+        </div>
+        <div class="gift-services-list" id="giftServicesList"></div>
+        <span class="field-error" id="giftServicesError" role="alert"></span>
+      </div>
+
+      <div class="gift-total-bar">
+        <span>Valor total del bono</span>
+        <strong id="giftTotalPrice">$0 COP</strong>
+      </div>
+
+      <div class="gift-section-block">
+        <h4>2. Datos del regalo</h4>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="giftBuyerName">Tu nombre (quien regala) <span class="required">*</span></label>
+            <input type="text" id="giftBuyerName" name="giftBuyerName" placeholder="" required />
+            <span class="field-error" id="giftBuyerError" role="alert"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="giftRecipientName">Nombre de quien recibe el regalo</label>
+            <input type="text" id="giftRecipientName" name="giftRecipientName" placeholder="" />
+          </div>
+
+          <div class="form-field form-field-full">
+            <span class="field-label">Ciudad de atención <span class="required">*</span></span>
+            <div class="city-selector city-selector-3" role="radiogroup" aria-label="Ciudad de atención del bono">
+              <label class="city-option">
+                <input type="radio" name="giftCity" value="Montería (Servicio a domicilio)" checked />
+                <span class="city-option-box">
+                  <strong>Montería</strong>
+                  <small>Servicio a domicilio</small>
+                </span>
+              </label>
+              <label class="city-option">
+                <input type="radio" name="giftCity" value="Tierralta (Agenda programada)" />
+                <span class="city-option-box">
+                  <strong>Tierralta</strong>
+                  <small>Agenda programada</small>
+                </span>
+              </label>
+              <label class="city-option">
+                <input type="radio" name="giftCity" value="Alrededores de Tierralta (Servicio a domicilio)" />
+                <span class="city-option-box">
+                  <strong>Alrededores de Tierralta</strong>
+                  <small>Servicio a domicilio</small>
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-field form-field-full">
+            <label for="giftMessage">Mensaje o dedicatoria <span class="optional">(opcional)</span></label>
+            <textarea
+              id="giftMessage"
+              name="giftMessage"
+              rows="3"
+              placeholder="Escribe la dedicatoria que deseas incluir en la tarjeta digital..."
+            ></textarea>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer-actions">
+        <button type="submit" class="btn btn-whatsapp btn-lg btn-full">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+          </svg>
+          <span>Enviar pedido de bono por WhatsApp</span>
+        </button>
+      </div>
+    </form>
+  </div>
+
+  <!-- =========================================================
+       MODAL: CONDICIONES DEL BONO DE REGALO
+  ========================================================== -->
+  <div class="modal-backdrop" id="giftTermsBackdrop" hidden></div>
+  <div class="modal-dialog modal-dialog-sm" id="giftTermsModal" role="dialog" aria-modal="true" aria-labelledby="giftTermsTitle" hidden>
+    <div class="modal-header">
+      <div>
+        <span class="section-kicker modal-kicker">Bonos de Regalo</span>
+        <h3 id="giftTermsTitle">Condiciones del bono</h3>
+      </div>
+      <button type="button" class="icon-close-btn" id="closeGiftTermsBtn" aria-label="Cerrar condiciones">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="modal-body terms-body">
+      <ul class="terms-list">
+        <li>
+          <strong>Formato digital personalizado:</strong> Una vez confirmado el pago por WhatsApp, Eliana te enviará una tarjeta digital con el nombre de quien recibe el regalo, los servicios incluidos y tu dedicatoria.
+        </li>
+        <li>
+          <strong>Vigencia:</strong> El bono tiene una vigencia de 60 días calendario a partir de la fecha de emisión para redimirlo con total tranquilidad.
+        </li>
+        <li>
+          <strong>Coordinación de la cita:</strong> La persona beneficiaria solo debe escribir por WhatsApp presentando su tarjeta digital para acordar el día, la franja horaria y la dirección de atención (Montería a domicilio, o agenda programada en Tierralta y sus alrededores).
+        </li>
+        <li>
+          <strong>Personalización:</strong> Si al realizar la valoración previa de piel se requiere ajustar un paso del protocolo por comodidad o seguridad, se adaptará sin costo adicional.
+        </li>
+      </ul>
+
+      <button type="button" class="btn btn-primary btn-full" id="termsToBuilderBtn">
+        Elegir servicios para regalar
+      </button>
+    </div>
+  </div>
+
+  <!-- Barra flotante móvil cuando hay servicios seleccionados -->
+  <div class="floating-bar" id="floatingBar" hidden>
+    <button type="button" class="floating-bar-info" id="floatingOpenDrawer">
+      <span class="floating-badge" id="floatingCount">1</span>
+      <span class="floating-text">
+        <strong id="floatingPrice">$80.000 COP</strong>
+        <small>Ver selección</small>
+      </span>
+    </button>
+    <a href="#agendar" class="btn btn-primary btn-sm" data-scroll-booking>Agendar cita →</a>
+  </div>
+
+  <!-- Notificación Toast sutil -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js" charset="UTF-8"></script>
+</body>
+</html>
